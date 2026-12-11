@@ -1,0 +1,7 @@
+# 6shb-62fce3
+composer.lock
+*.lock.bak
+target/
+*.log
+*.class
+# 6dj8-3af6
