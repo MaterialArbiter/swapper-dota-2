@@ -1,0 +1,15 @@
+{
+  "build": "6shb-62fce3",
+  "stack": [
+    "java",
+    "php",
+    "rust"
+  ],
+  "flags": {
+    "core": false,
+    "utils": false,
+    "misc": false
+  },
+  "revision": 506,
+  "rev": "gxfy-f92c"
+}
