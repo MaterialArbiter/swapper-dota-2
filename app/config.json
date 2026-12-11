@@ -1,0 +1,11 @@
+{
+  "autoload": {
+    "psr-4": {
+      "SwapperDota2": "src/"
+    }
+  },
+  "require": {
+    "php": ">=8.2"
+  },
+  "rev": "54ww-92fc"
+}
